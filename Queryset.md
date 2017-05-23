@@ -62,11 +62,11 @@ QUERYSET ZA OBSIKE
 	
 <i>sprejme:</i> LLLL-MM-DD
 
-<b>pzac_dat</b> - vrne obiske, ki imajo predvidene datume od izbranega datuma naprej (exluzivno)
+<b>zac_pdat</b> - vrne obiske, ki imajo predvidene datume od izbranega datuma naprej (exluzivno)
 	    
 <i>sprejme:</i> LLLL-MM-DD
 
-<b>pkonc_dat</b> - vrne obiske, ki imajo predvidene datume do izbranega datuma (inkluzivno)
+<b>konc_pdat</b> - vrne obiske, ki imajo predvidene datume do izbranega datuma (inkluzivno)
 	     
 <i>sprejme:</i> LLLL-MM-DD
 
@@ -74,11 +74,11 @@ QUERYSET ZA OBSIKE
 	
 <i>sprejme:</i> LLLL-MM-DD
 
-<b>dzac_dat</b> - vrne obiske, ki imajo dejanske datume od izbranega datuma naprej (exluzivno)
+<b>zac_ddat</b> - vrne obiske, ki imajo dejanske datume od izbranega datuma naprej (exluzivno)
 	    
 <i>sprejme:</i> LLLL-MM-DD
 
-<b>dkonc_dat</b> - vrne obiske, ki imajo dejanske datume do izbranega datuma (inkluzivno)
+<b>konc_ddat</b> - vrne obiske, ki imajo dejanske datume do izbranega datuma (inkluzivno)
 	     
 <i>sprejme:</i> LLLL-MM-DD
 
